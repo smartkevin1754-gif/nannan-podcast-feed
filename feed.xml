@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>楠楠聊AI</title>
+    <link>https://www.xiaoyuzhoufm.com/podcast/6b2a3205745b57f7769704e1</link>
+    <description>楠楠和小宇每周用 5 分钟拆一个抖音小红书规则与流量问题：AI 内容标识、完播率、搜索与收藏、限流误判。区分官方规则、实际操作和猜测，帮创作者少踩坑。</description>
+    <language>zh-cn</language>
+    <itunes:author>楠德糊涂</itunes:author>
+    <itunes:image href="https://image.xyzcdn.net/FnFGNkoZw9iBnO-YUnKHLuS53hYi"/>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>完播率低先改哪？</title>
+      <link>https://www.xiaoyuzhoufm.com/episode/6b2b70c4f59d3cbe2275b3b0</link>
+      <guid isPermaLink="false">6b2b70c4f59d3cbe2275b3b0</guid>
+      <pubDate>Wed, 23 Dec 2026 07:05:24 +0000</pubDate>
+      <description><![CDATA[视频发出去完播率低，到底先改封面、开头，还是时长？网上流传的 30%、40% 及格线，到底能不能信？
+这一集楠楠和小宇把数据拆开看：完播率不是官方及格线，它只回答一件事——点进来的人，有多少愿意陪你走到最后。
+本集重点：
+- 先看留存曲线掉在哪里：前几秒断崖下滑，先改开头第一句话；中间掉，看掉点那一秒发生了什么，下一集只改那一处
+- 点赞、评论、收藏、转发分开看：点赞是认同，评论是讨论，收藏是实用，转发是愿意介绍给朋友
+- 小红书先看曝光和点击：点击低先改封面第一行和标题；点击不错、收藏低，是内容没给到值得存下来的东西
+- 收藏率没有官方统一标准，最可靠的基准是自己最近几篇同类笔记的中位数
+- 流量来源怎么看：推荐流量拼开头和封面，搜索流量拼标题里的搜索词和直接回答
+- 播放卡住先别判断限流：先排查违规提示、标题封面夸大、题材跳变三件事
+- 诊断顺序：先看留存找掉点，再看互动分清价值，最后看涨粉；发布后 24 小时和 72 小时各记一次，不要每小时刷新
+一句话总结：数据不是用来判死刑的，是用来定位的。
+下一集预告：原创查重到底查什么，为什么换个标题也躲不过去。]]></description>
+      <enclosure url="https://media.xyzcdn.net/6b2a3205745b57f7769704e1/noME2Tf9OuDGOcZYzB9Y2A_uXjJp.m4a" length="4676384" type="audio/mp4"/>
+      <itunes:duration>00:04:49</itunes:duration>
+      <itunes:image href="https://image.xyzcdn.net/FvfD8h_ZpAGENOXVB6hTzXYx7aa0.jpg"/>
+    </item>
+    <item>
+      <title>标题：AI内容要不要标识？标识了会不会被限流</title>
+      <link>https://www.xiaoyuzhoufm.com/episode/6b2a34e5ee39310e2e092b98</link>
+      <guid isPermaLink="false">6b2a34e5ee39310e2e092b98</guid>
+      <pubDate>Tue, 22 Dec 2026 08:32:11 +0000</pubDate>
+      <description><![CDATA[简介：AI 生成的内容，到底要不要主动标识？标识了会不会被限流？同一条视频发抖音还可以、发小红书却反响一般，问题出在哪？
+本集重点：
+* 标识办法已施行：发布 AI 生成内容应主动声明，删改、隐匿标识被明确禁止
+* 抖音：发布页勾选“内容由 AI 生成”，主动标识不限流，漏标被识别后可能补标并限制推荐
+* 小红书：鼓励 AI 辅助创作但须主动标明，未标被识别后补标并限制分发
+* 双平台流量逻辑不同：抖音拼停留和完播，小红书拼搜索匹配和收藏价值
+* 创作者清单：主动勾选声明、抖音封面标题一眼能懂、小红书图文标题带年龄和具体问题、记录 24/72 小时数据再判断
+一句话总结：标识不是流量的敌人，漏标和一稿多投式的搬运才是。]]></description>
+      <enclosure url="https://media.xyzcdn.net/6b2a3205745b57f7769704e1/FhFDm1scHazeWD6ORwQZO-8YateX.m4a" length="3401304" type="audio/mp4"/>
+      <itunes:duration>00:03:30</itunes:duration>
+      <itunes:image href="https://image.xyzcdn.net/FlzSEk8eJka34mLQwn7knFbHlf3g.jpeg"/>
+    </item>
+  </channel>
+</rss>
